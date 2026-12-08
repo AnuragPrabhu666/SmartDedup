@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+/* Sky Light theme colours */
+@theme {
+  --color-page: #f5f8fc;
+  --color-card: #ffffff;
+  --color-brand: #2b8fe0;
+  --color-brand-tint: #e6f1fb;
+  --color-ink: #14233a;
+  --color-muted: #6b7c93;
+  --color-line: #e1e8f1;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-page);
+  color: var(--color-ink);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+:root[data-theme="dark"] {
+  --color-page: #101827;
+  --color-card: #182334;
+  --color-brand: #63aef3;
+  --color-brand-tint: #203a56;
+  --color-ink: #edf4fc;
+  --color-muted: #9baac0;
+  --color-line: #2a3950;
+}
